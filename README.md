@@ -23,3 +23,13 @@ If `node -v` is below 20, this machine also has Node 20 here:
 Put that folder first on PATH, then run `npm run dev`.
 
 Reset sample data is at the bottom of the sidebar. Data stays in this browser until you reset it.
+
+## Share one file
+
+`guidepost.html` is the whole app in a single file. Send that file. The other person opens it in a browser. Nothing to install, and their data stays in that browser.
+
+Regenerate it from this folder:
+
+```bash
+npm run build:share
+```
